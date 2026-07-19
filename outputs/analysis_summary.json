@@ -1,0 +1,19 @@
+{
+  "initial_rows": 541909,
+  "initial_customers": 4372,
+  "initial_missing_customer_rows": 135080,
+  "cancel_rows_removed": 9288,
+  "non_positive_rows_removed": 2517,
+  "missing_customer_rows_removed": 132220,
+  "duplicate_rows_removed": 5192,
+  "clean_rows": 392692,
+  "clean_customers": 4338,
+  "date_start": "2010-12-01",
+  "date_end": "2011-12-09",
+  "total_revenue": 8887208.89,
+  "total_orders": 18532,
+  "top_revenue_segment": "Champions",
+  "top_revenue_segment_share": 0.7294,
+  "champions_customers": 1315,
+  "at_risk_customers": 650
+}
